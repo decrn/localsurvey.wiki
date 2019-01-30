@@ -1,7 +1,3 @@
-# Spec
-
-## Survey builder
-
 ### Command Area
 
 Survey builder is an interactive page with a command area at the top where users can quickly return to the survey overview, undo (last edit), redo, and preview the survey they're working on.
